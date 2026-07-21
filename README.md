@@ -1,4 +1,5 @@
 
+
 # 📖 Wordly Dictionary
 
 A simple, clean, and responsive web-based English dictionary that fetches word definitions, pronunciations, examples, and synonyms using the [Free Dictionary API](https://dictionaryapi.dev/).
@@ -30,23 +31,12 @@ A simple, clean, and responsive web-based English dictionary that fetches word d
 
 ## 🛠️ Tech Stack
 
-Table
 
-Technology
-
-Purpose
-
-HTML5
-
-Semantic page structure
-
-CSS3
-
-Styling, animations, and responsive layout
-
-JavaScript
-
-API integration and DOM manipulation
+| Technology  | Purpose| 
+| :--- | :---: | ---: |
+| HTML5 | Semantic page structure
+| CSS3 | Styling, animations, and responsive layout
+| avaScript | API integration and DOM manipulation
 
 [Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -134,7 +124,7 @@ GET https://api.dictionaryapi.dev/api/v2/entries/en/{word}
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](https://www.kimi.com/chat/LICENSE).
+This project is open source and available under the [MIT License.](https://github.com/okothcodes-commits/wordly_dictionary)
 
 ----------
 
